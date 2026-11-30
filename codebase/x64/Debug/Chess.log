@@ -1,0 +1,7 @@
+﻿  Source.cpp
+C:\Users\megyesig\source\repos\Chess\Source.cpp(593,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(897,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1127,1): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1144,23): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1222,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  Chess.vcxproj -> C:\Users\megyesig\source\repos\Chess\x64\Debug\Chess.exe

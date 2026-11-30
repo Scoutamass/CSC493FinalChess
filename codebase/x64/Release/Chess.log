@@ -1,0 +1,22 @@
+﻿  Source.cpp
+C:\Users\megyesig\source\repos\Chess\Source.cpp(593,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(613,70): warning C4804: '-': unsafe use of type 'bool' in operation
+C:\Users\megyesig\source\repos\Chess\Source.cpp(895,16): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1124,1): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1141,23): warning C4018: '>=': signed/unsigned mismatch
+C:\Users\megyesig\source\repos\Chess\Source.cpp(1219,39): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+Source.obj : error LNK2001: unresolved external symbol SDL_SetWindowSize
+Source.obj : error LNK2001: unresolved external symbol SDL_RenderClear
+Source.obj : error LNK2001: unresolved external symbol SDL_GetError
+Source.obj : error LNK2001: unresolved external symbol SDL_RenderDrawRect
+Source.obj : error LNK2001: unresolved external symbol SDL_Delay
+Source.obj : error LNK2001: unresolved external symbol SDL_GetDesktopDisplayMode
+Source.obj : error LNK2001: unresolved external symbol SDL_GetGlobalMouseState
+Source.obj : error LNK2001: unresolved external symbol SDL_GetWindowPosition
+Source.obj : error LNK2001: unresolved external symbol SDL_GetTicks
+Source.obj : error LNK2001: unresolved external symbol SDL_CreateRenderer
+Source.obj : error LNK2001: unresolved external symbol SDL_RenderPresent
+Source.obj : error LNK2001: unresolved external symbol SDL_RenderFillRect
+Source.obj : error LNK2001: unresolved external symbol SDL_CreateWindow
+Source.obj : error LNK2001: unresolved external symbol SDL_SetRenderDrawColor
+C:\Users\megyesig\source\repos\Chess\x64\Release\Chess.exe : fatal error LNK1120: 14 unresolved externals
